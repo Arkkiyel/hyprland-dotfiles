@@ -1,0 +1,29 @@
+# Audio visualizer for the terminal.
+# Keys: q quit, up/down sensitivity, left/right bar width.
+
+[general]
+framerate = 60
+bar_width = 2
+bar_spacing = 1
+
+[input]
+# Follows the current output device
+method = pipewire
+source = auto
+
+[output]
+method = noncurses
+channels = stereo
+
+[color]
+# Dark pink at the bottom to light pink at the top
+gradient = 1
+gradient_count = 4
+gradient_color_1 = '#cf4f82'
+gradient_color_2 = '#ee7fa8'
+gradient_color_3 = '#ffb0cc'
+gradient_color_4 = '#ffdce8'
+
+[smoothing]
+monstercat = 1
+noise_reduction = 80
