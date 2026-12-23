@@ -1,0 +1,12 @@
+# Backups and temporary files
+*.bak
+*.bak-*
+*.new
+__pycache__/
+
+# Generated at runtime
+config/hypr/hyprtoolkit.conf
+config/fastfetch/use-default
+
+# Personal ASCII artwork
+config/fastfetch/*.txt
