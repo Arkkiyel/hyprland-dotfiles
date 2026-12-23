@@ -1,0 +1,6 @@
+#%PAM-1.0
+# Only opens KWallet. The lock screen has already verified the password.
+auth     required  pam_permit.so
+auth     optional  pam_kwallet5.so
+session  required  pam_permit.so
+session  optional  pam_kwallet5.so auto_start force_run

@@ -1,0 +1,81 @@
+{
+  "general": {
+    "apps": {
+      "terminal": [
+        "konsole"
+      ],
+      "audio": [
+        "pavucontrol"
+      ],
+      "explorer": [
+        "dolphin"
+      ]
+    },
+    "idle": {
+      "timeouts": [
+        {
+          "timeout": 300,
+          "idleAction": [
+            "brightnessctl",
+            "-s",
+            "set",
+            "10%"
+          ],
+          "returnAction": [
+            "brightnessctl",
+            "-r"
+          ]
+        },
+        {
+          "timeout": 600,
+          "idleAction": "lock"
+        },
+        {
+          "timeout": 660,
+          "idleAction": "dpms off",
+          "returnAction": "dpms on"
+        }
+      ],
+      "lockBeforeSleep": false
+    }
+  },
+  "bar": {
+    "workspaces": {
+      "shown": 5
+    }
+  },
+  "session": {
+    "icons": {
+      "hibernate": "bedtime"
+    },
+    "commands": {
+      "hibernate": [
+        "systemctl",
+        "suspend"
+      ]
+    }
+  },
+  "services": {
+    "clockFormat": "TwentyFourHour",
+    "weatherUnits": "Celsius",
+    "visualiserBars": 30
+  },
+  "lock": {
+    "enableFprint": false,
+    "enableFaceAuth": false,
+    "useWallpaper": true
+  },
+  "notifs": {
+    "actionOnClick": true
+  },
+  "background": {
+    "visualiser": {
+      "enabled": true,
+      "autoHide": true,
+      "blur": true,
+      "spacing": 1,
+      "rounding": 1,
+      "centerGap": 0
+    }
+  }
+}
