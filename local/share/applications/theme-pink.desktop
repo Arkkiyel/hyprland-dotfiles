@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Theme: Soft Pink
+Comment=Use the soft pink colors
+Exec=@HOME@/.config/hypr/scripts/theme.sh pink
+Icon=preferences-desktop-color
+Keywords=theme;color;pink;wallpaper;
+Categories=Settings;

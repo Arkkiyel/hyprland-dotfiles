@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Theme: Follow Wallpaper
+Comment=Take colors from the wallpaper
+Exec=@HOME@/.config/hypr/scripts/theme.sh wallpaper
+Icon=preferences-desktop-color
+Keywords=theme;color;pink;wallpaper;
+Categories=Settings;
